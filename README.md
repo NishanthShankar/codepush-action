@@ -1,6 +1,8 @@
-# GitHub Actions for Firebase
+# GitHub Action for CodePush
 
-This Action for [appcenter codepush](https://github.com/microsoft/appcenter-cli) enables arbitrary actions with the `appcenter` command-line client.
+Release a React Native update to CodePush from a GitHub workflow. The action wraps the [`appcenter` command-line client](https://github.com/microsoft/appcenter-cli), so every `appcenter` command works.
+
+**Status: archived.** Microsoft retired Visual Studio App Center, the service this action talks to, so it no longer has anything to deploy to. It stays here as it was used: 15 stars and 27 forks.
 
 ## Inputs
 
